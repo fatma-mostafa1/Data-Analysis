@@ -1,0 +1,17 @@
+asian: 0
+boho: 1
+coastal: 2
+contemporary: 3
+craftsman: 4
+eclectic: 5
+farmhouse: 6
+french-country: 7
+industrial: 8
+mediterranean: 9
+minimalist: 10
+modern: 11
+scandinavian: 12
+shabby-chic-style: 13
+southwestern: 14
+tropical: 15
+victorian: 16
